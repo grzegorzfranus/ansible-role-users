@@ -5,6 +5,13 @@ All notable changes to this User Management role will be documented in this file
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.5](https://github.com/grzegorzfranus/ansible-role-users/compare/v1.5.4...v1.5.5) (2026-12-21)
+
+
+### Dependencies
+
+* **deps:** bump raven-actions/actionlint from 2.2.0 to 2.3.0 in the minor-and-patch group ([#48](https://github.com/grzegorzfranus/ansible-role-users/issues/48)) ([514d5ae](https://github.com/grzegorzfranus/ansible-role-users/commit/514d5aea890e15d283d414a94af8cbdecdc5871c))
+
 ## [1.5.4](https://github.com/grzegorzfranus/ansible-role-users/compare/v1.5.3...v1.5.4) (2026-10-19)
 
 
