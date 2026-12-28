@@ -5,6 +5,13 @@ All notable changes to this User Management role will be documented in this file
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.6](https://github.com/grzegorzfranus/ansible-role-users/compare/v1.5.5...v1.5.6) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in the minor-and-patch group ([#50](https://github.com/grzegorzfranus/ansible-role-users/issues/50)) ([fee1a8c](https://github.com/grzegorzfranus/ansible-role-users/commit/fee1a8c1b960df7a2e4b74c906333ea09216bfb7))
+
 ## [1.5.5](https://github.com/grzegorzfranus/ansible-role-users/compare/v1.5.4...v1.5.5) (2026-12-21)
 
 
